@@ -1,0 +1,11 @@
+# KLoSA data and individual-level intermediate files must never be committed
+*.sav
+*.pkl
+*.rds
+fg_export.csv
+msm_long.csv
+klosa_raw
+work/
+fig/
+logs/
+__pycache__/

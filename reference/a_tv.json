@@ -1,0 +1,42 @@
+{
+ "time_updated_chewing": {
+  "intervals": 57338,
+  "events": 1753,
+  "hr": "1.58 (1.42-1.77)",
+  "note": "chewing ability updated at each interview and applied to the following interval"
+ },
+ "chewing_change_w1_to_w2": {
+  "n_both": 8284,
+  "poor_to_good": 812,
+  "good_to_poor": 938,
+  "stable_poor": 793
+ },
+ "after_frailty": {
+  "0": {
+   "n": 1151,
+   "with_later_assessment": 698,
+   "recovered_below_0_25": 427,
+   "died_after_frailty": 616
+  },
+  "1": {
+   "n": 602,
+   "with_later_assessment": 385,
+   "recovered_below_0_25": 221,
+   "died_after_frailty": 377
+  }
+ },
+ "death_after_frailty_hr": "0.99 (0.86-1.13)",
+ "illness_death_transition_counts": {
+  "nonfrail_to_frail": 1753,
+  "nonfrail_to_death": 2334,
+  "frail_to_death": 993,
+  "frail_to_nonfrail_recovery": 648
+ },
+ "e_value": {
+  "hr": 1.183,
+  "lower": 1.067,
+  "e_point": 1.5,
+  "e_lower_ci": 1.26,
+  "note": "HR converted to approximate RR for a common outcome: RR=(1-0.5^sqrt(HR))/(1-0.5^sqrt(1/HR))"
+ }
+}

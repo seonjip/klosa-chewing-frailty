@@ -1,0 +1,43 @@
+{
+ "impl1_weighted_cox_lifelines": {
+  "rows": 751870,
+  "note": "model-based SE (no sandwich); see impl2 bootstrap CI",
+  "shr": "1.15 (1.03-1.27)",
+  "coef": 0.13848,
+  "all_terms": {
+   "poor_chew": "1.15 (1.03-1.27)",
+   "age10": "1.79 (1.69-1.89)",
+   "female": "0.86 (0.78-0.95)",
+   "edu2": "0.87 (0.74-1.02)",
+   "edu3": "0.81 (0.69-0.94)",
+   "edu4": "0.72 (0.57-0.92)",
+   "fi01": "2.23 (2.04-2.43)"
+  }
+ },
+ "impl2_point": {
+  "shr": 1.1484,
+  "coef": 0.1384,
+  "model_based_ci": "1.03-1.27"
+ },
+ "coef_difference_impl1_vs_impl2": 8e-05,
+ "fg_exposure_x_logt": {
+  "coef": -0.405,
+  "p": 0.0
+ },
+ "impl2_newton_numpy": {
+  "shr": "1.15 (1.03-1.28)",
+  "coef": 0.1384,
+  "naive_model_se": 0.0533,
+  "bootstrap_se": 0.0551,
+  "bootstrap_reps": 200,
+  "all_terms": {
+   "poor_chew": 1.148,
+   "age10": 1.787,
+   "female": 0.86,
+   "edu2": 0.87,
+   "edu3": 0.81,
+   "edu4": 0.724,
+   "fi01": 2.228
+  }
+ }
+}

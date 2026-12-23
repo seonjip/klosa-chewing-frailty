@@ -1,0 +1,459 @@
+{
+ "death_dates_by_exposure": {
+  "all_deaths": {
+   "complete": {
+    "good_to_fair": 2144,
+    "chewing_difficulty": 863,
+    "all": 3007
+   },
+   "day_imputed": {
+    "good_to_fair": 152,
+    "chewing_difficulty": 59,
+    "all": 211
+   },
+   "month_and_day_imputed": {
+    "good_to_fair": 52,
+    "chewing_difficulty": 15,
+    "all": 67
+   },
+   "year_imputed": {
+    "good_to_fair": 28,
+    "chewing_difficulty": 14,
+    "all": 42
+   }
+  },
+  "deaths_before_frailty": {
+   "complete": {
+    "good_to_fair": 1564,
+    "chewing_difficulty": 509,
+    "all": 2073
+   },
+   "day_imputed": {
+    "good_to_fair": 131,
+    "chewing_difficulty": 44,
+    "all": 175
+   },
+   "month_and_day_imputed": {
+    "good_to_fair": 43,
+    "chewing_difficulty": 12,
+    "all": 55
+   },
+   "year_imputed": {
+    "good_to_fair": 22,
+    "chewing_difficulty": 9,
+    "all": 31
+   }
+  },
+  "n_deaths": {
+   "good_to_fair": 2376,
+   "chewing_difficulty": 951
+  },
+  "n_deaths_before_frailty": {
+   "good_to_fair": 1760,
+   "chewing_difficulty": 574
+  },
+  "p_any_imputed_vs_exposure": 0.65158,
+  "year_imputed_by_event": {
+   "frailty_observed_first": 11,
+   "death_before_frailty": 31
+  }
+ },
+ "death_date_sensitivity": {
+  "primary": {
+   "n": 9211,
+   "frailty": 1753,
+   "deaths_before_frailty": 2334,
+   "hr": "1.18 (1.07-1.31)",
+   "hr_death": "1.02 (0.92-1.13)"
+  },
+  "year_imputed_excluded": {
+   "n": 9169,
+   "frailty": 1742,
+   "deaths_before_frailty": 2303,
+   "hr": "1.19 (1.07-1.32)",
+   "hr_death": "1.02 (0.92-1.13)"
+  },
+  "any_imputed_excluded": {
+   "n": 8891,
+   "frailty": 1694,
+   "deaths_before_frailty": 2073,
+   "hr": "1.19 (1.08-1.33)",
+   "hr_death": "1.02 (0.92-1.13)"
+  }
+ },
+ "deaths_after_wave10_reference": {
+  "reference_date": "2024-10-26",
+  "before": 3322,
+  "on": 0,
+  "after": 5,
+  "after_by_group": {
+   "good_to_fair": 4,
+   "chewing_difficulty": 1
+  },
+  "after_death_before_frailty": 3,
+  "after_frailty_observed_first": 2,
+  "after_exit_wave": [
+   10
+  ],
+  "after_any_imputed": 0
+ },
+ "fi_baseline": {
+  "all": {
+   "n": 9211,
+   "mean": 0.073261,
+   "sd": 0.058271,
+   "p5": 0.0,
+   "q1": 0.032258,
+   "median": 0.064516,
+   "q3": 0.112903,
+   "p95": 0.188172,
+   "p99": 0.228495,
+   "max": 0.247312,
+   "zero": 1086,
+   "bands": {
+    "0": 1086,
+    ">0 to <0.05": 3046,
+    "0.05 to <0.10": 2456,
+    "0.10 to <0.15": 1501,
+    "0.15 to <0.20": 800,
+    "0.20 to <0.25": 322
+   }
+  },
+  "good_to_fair": {
+   "n": 7404,
+   "mean": 0.063507,
+   "sd": 0.053318,
+   "p5": 0.0,
+   "q1": 0.016129,
+   "median": 0.048387,
+   "q3": 0.096774,
+   "p95": 0.169355,
+   "p99": 0.217742,
+   "max": 0.247312,
+   "zero": 1048,
+   "bands": {
+    "0": 1048,
+    ">0 to <0.05": 2759,
+    "0.05 to <0.10": 1958,
+    "0.10 to <0.15": 1039,
+    "0.15 to <0.20": 460,
+    "0.20 to <0.25": 140
+   }
+  },
+  "chewing_difficulty": {
+   "n": 1807,
+   "mean": 0.113224,
+   "sd": 0.060622,
+   "p5": 0.016129,
+   "q1": 0.064516,
+   "median": 0.110215,
+   "q3": 0.155914,
+   "p95": 0.22043,
+   "p99": 0.239247,
+   "max": 0.247312,
+   "zero": 38,
+   "bands": {
+    "0": 38,
+    ">0 to <0.05": 287,
+    "0.05 to <0.10": 498,
+    "0.10 to <0.15": 462,
+    "0.15 to <0.20": 340,
+    "0.20 to <0.25": 182
+   }
+  }
+ },
+ "fi_baseline_before_exclusions": {
+  "n": 10254,
+  "mean": 0.089466,
+  "sd": 0.097202,
+  "p5": 0.0,
+  "q1": 0.032258,
+  "median": 0.064516,
+  "q3": 0.120968,
+  "p95": 0.252688,
+  "p99": 0.536079,
+  "max": 0.790323,
+  "zero": 1197,
+  "bands": {
+   "0": 1197,
+   ">0 to <0.05": 3223,
+   "0.05 to <0.10": 2595,
+   "0.10 to <0.15": 1547,
+   "0.15 to <0.20": 820,
+   "0.20 to <0.25": 332
+  },
+  "frail": 540
+ },
+ "item_missing_baseline": {
+  "cohort": {
+   "C006": 0,
+   "C011": 0,
+   "C016": 0,
+   "C023": 0,
+   "C028": 1,
+   "C033": 0,
+   "C038": 0,
+   "C043": 0,
+   "C048": 1,
+   "C201": 0,
+   "C202": 0,
+   "C203": 0,
+   "C204": 0,
+   "C205": 0,
+   "C206": 0,
+   "C207": 0,
+   "C208": 0,
+   "C209": 0,
+   "C210": 0,
+   "C211": 0,
+   "C212": 0,
+   "C213": 1,
+   "C215": 1,
+   "C152": 0,
+   "C144": 53,
+   "C081": 17,
+   "C084": 0,
+   "C075": 17,
+   "C083": 0,
+   "C056": 0,
+   "C061": 0
+  },
+  "all_baseline": {
+   "C006": 0,
+   "C011": 1,
+   "C016": 0,
+   "C023": 0,
+   "C028": 1,
+   "C033": 0,
+   "C038": 0,
+   "C043": 0,
+   "C048": 1,
+   "C201": 0,
+   "C202": 0,
+   "C203": 0,
+   "C204": 0,
+   "C205": 0,
+   "C206": 0,
+   "C207": 0,
+   "C208": 0,
+   "C209": 0,
+   "C210": 0,
+   "C211": 1,
+   "C212": 0,
+   "C213": 1,
+   "C215": 1,
+   "C152": 0,
+   "C144": 74,
+   "C081": 25,
+   "C084": 0,
+   "C075": 25,
+   "C083": 0,
+   "C056": 0,
+   "C061": 0
+  },
+  "cohort_by_number_missing": {
+   "0": 9139,
+   "1": 53,
+   "2": 19
+  }
+ },
+ "cronbach_alpha_baseline": {
+  "n": 10151,
+  "alpha": 0.848
+ },
+ "fi_by_wave": {
+  "1": {
+   "n": 9211,
+   "mean": 0.073261,
+   "median": 0.064516,
+   "p99": 0.228495,
+   "max": 0.247312,
+   "zero_pct": 11.7903,
+   "frail_pct": 0.0
+  },
+  "2": {
+   "n": 8284,
+   "mean": 0.08661,
+   "median": 0.069892,
+   "p99": 0.376801,
+   "max": 0.776882,
+   "zero_pct": 8.4259,
+   "frail_pct": 3.0299
+  },
+  "3": {
+   "n": 7618,
+   "mean": 0.095732,
+   "median": 0.080645,
+   "p99": 0.489247,
+   "max": 0.774194,
+   "zero_pct": 6.9835,
+   "frail_pct": 4.3056
+  },
+  "4": {
+   "n": 7242,
+   "mean": 0.100267,
+   "median": 0.080645,
+   "p99": 0.50586,
+   "max": 0.774194,
+   "zero_pct": 7.0008,
+   "frail_pct": 4.2392
+  },
+  "5": {
+   "n": 6827,
+   "mean": 0.109834,
+   "median": 0.091398,
+   "p99": 0.564516,
+   "max": 0.819892,
+   "zero_pct": 5.3904,
+   "frail_pct": 5.4782
+  },
+  "6": {
+   "n": 6463,
+   "mean": 0.115052,
+   "median": 0.096774,
+   "p99": 0.534946,
+   "max": 0.814516,
+   "zero_pct": 5.0286,
+   "frail_pct": 6.6997
+  },
+  "7": {
+   "n": 6012,
+   "mean": 0.121168,
+   "median": 0.096774,
+   "p99": 0.591102,
+   "max": 0.790323,
+   "zero_pct": 3.1437,
+   "frail_pct": 7.3686
+  },
+  "8": {
+   "n": 5620,
+   "mean": 0.121861,
+   "median": 0.104839,
+   "p99": 0.531237,
+   "max": 0.768817,
+   "zero_pct": 3.3274,
+   "frail_pct": 7.1708
+  },
+  "9": {
+   "n": 5240,
+   "mean": 0.127726,
+   "median": 0.107527,
+   "p99": 0.572715,
+   "max": 0.819892,
+   "zero_pct": 2.6527,
+   "frail_pct": 7.9771
+  },
+  "10": {
+   "n": 4773,
+   "mean": 0.134591,
+   "median": 0.112903,
+   "p99": 0.561828,
+   "max": 0.758065,
+   "zero_pct": 2.4513,
+   "frail_pct": 9.5747
+  }
+ },
+ "fi_spearman_consecutive_waves": {
+  "1-2": 0.758,
+  "2-3": 0.788,
+  "3-4": 0.816,
+  "4-5": 0.819,
+  "5-6": 0.847,
+  "6-7": 0.842,
+  "7-8": 0.856,
+  "8-9": 0.81,
+  "9-10": 0.81
+ },
+ "model_age_sex_education": "1.46 (1.32-1.62)",
+ "fi_bands": {
+  "estimates": {
+   "<0.05": {
+    "n": 4132,
+    "chewing_difficulty": 325,
+    "events": 291,
+    "hr": "0.93 (0.65-1.31)"
+   },
+   "0.05 to <0.10": {
+    "n": 2456,
+    "chewing_difficulty": 498,
+    "events": 449,
+    "hr": "1.32 (1.07-1.62)"
+   },
+   "0.10 to <0.15": {
+    "n": 1501,
+    "chewing_difficulty": 462,
+    "events": 478,
+    "hr": "1.03 (0.85-1.24)"
+   },
+   "0.15 to <0.25": {
+    "n": 1122,
+    "chewing_difficulty": 522,
+    "events": 535,
+    "hr": "1.27 (1.07-1.51)"
+   }
+  },
+  "heterogeneity_separate_fits": {
+   "Q": 5.639,
+   "df": 3,
+   "p": 0.1306
+  },
+  "heterogeneity_product_terms": {
+   "lr_chi2": 4.737,
+   "df": 3,
+   "p": 0.1921
+  }
+ },
+ "frailty_after_missed_wave": {
+  "events": 1753,
+  "after_missed_wave": 69,
+  "by_group": {
+   "good_to_fair": {
+    "events": 1151,
+    "after_missed_wave": 47
+   },
+   "chewing_difficulty": {
+    "events": 602,
+    "after_missed_wave": 22
+   }
+  },
+  "returned_after_missed_wave": 1116,
+  "returned_after_missed_wave_by_group": {
+   "good_to_fair": 938,
+   "chewing_difficulty": 178
+  }
+ },
+ "censored_before_first_missed_wave": {
+  "n": 8863,
+  "frailty": 1610,
+  "deaths_before_frailty": 2200,
+  "hr": "1.17 (1.05-1.31)",
+  "hr_death": "1.01 (0.92-1.12)",
+  "follow_up_cut": 1065,
+  "no_time_at_risk": 348
+ },
+ "last_interview_to_death_years": {
+  "n": 2334,
+  "le_1": 571,
+  "gt_1_le_2_5": 919,
+  "gt_2_5": 844,
+  "median": 1.64
+ },
+ "under_observation": {
+  "5": {
+   "good_to_fair": 6581,
+   "chewing_difficulty": 1416
+  },
+  "10": {
+   "good_to_fair": 5621,
+   "chewing_difficulty": 1047
+  },
+  "15": {
+   "good_to_fair": 4450,
+   "chewing_difficulty": 725
+  },
+  "16": {
+   "good_to_fair": 4162,
+   "chewing_difficulty": 647
+  }
+ }
+}

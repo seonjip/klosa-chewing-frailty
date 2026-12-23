@@ -1,0 +1,218 @@
+{
+ "table1": {
+  "income_10000_krw": {
+   "good_to_fair": {
+    "median": 1500.0,
+    "q1": 400.0,
+    "q3": 3000.0
+   },
+   "chewing_difficulty": {
+    "median": 600.0,
+    "q1": 180.0,
+    "q3": 1800.0
+   },
+   "p": 1.748101138015718e-68,
+   "smd": 0.3911
+  },
+  "body_mass_index": {
+   "good_to_fair": {
+    "mean": 23.31,
+    "sd": 2.721
+   },
+   "chewing_difficulty": {
+    "mean": 22.862,
+    "sd": 3.007
+   },
+   "p": 2.050795948206968e-09,
+   "smd": 0.1562
+  },
+  "smoking": {
+   "good_to_fair": {
+    "never": {
+     "n": 5296,
+     "pct": 71.529
+    },
+    "former": {
+     "n": 683,
+     "pct": 9.225
+    },
+    "current": {
+     "n": 1425,
+     "pct": 19.246
+    }
+   },
+   "chewing_difficulty": {
+    "never": {
+     "n": 1239,
+     "pct": 68.567
+    },
+    "former": {
+     "n": 201,
+     "pct": 11.123
+    },
+    "current": {
+     "n": 366,
+     "pct": 20.255
+    }
+   },
+   "p": 0.01818822236346486,
+   "smd": 0.0729
+  },
+  "alcohol_use": {
+   "good_to_fair": {
+    "never": {
+     "n": 4054,
+     "pct": 54.754
+    },
+    "former": {
+     "n": 388,
+     "pct": 5.24
+    },
+    "current": {
+     "n": 2962,
+     "pct": 40.005
+    }
+   },
+   "chewing_difficulty": {
+    "never": {
+     "n": 984,
+     "pct": 54.455
+    },
+    "former": {
+     "n": 176,
+     "pct": 9.74
+    },
+    "current": {
+     "n": 647,
+     "pct": 35.805
+    }
+   },
+   "p": 1.3998591964536873e-12,
+   "smd": 0.1788
+  },
+  "married": {
+   "good_to_fair": {
+    "yes": {
+     "n": 6060,
+     "pct": 81.848
+    }
+   },
+   "chewing_difficulty": {
+    "yes": {
+     "n": 1190,
+     "pct": 65.855
+    }
+   },
+   "p": 6.231355931037989e-50,
+   "smd": 0.3701
+  },
+  "regular_exercise": {
+   "good_to_fair": {
+    "yes": {
+     "n": 3062,
+     "pct": 41.356
+    }
+   },
+   "chewing_difficulty": {
+    "yes": {
+     "n": 561,
+     "pct": 31.046
+    }
+   },
+   "p": 1.0833490917839451e-15,
+   "smd": 0.2158
+  },
+  "dental_visit_past_year": {
+   "good_to_fair": {
+    "yes": {
+     "n": 1982,
+     "pct": 26.769
+    }
+   },
+   "chewing_difficulty": {
+    "yes": {
+     "n": 720,
+     "pct": 39.845
+    }
+   },
+   "p": 9.435771463362314e-28,
+   "smd": 0.2803
+  },
+  "weight_loss_5kg_past_year": {
+   "good_to_fair": {
+    "yes": {
+     "n": 481,
+     "pct": 6.496
+    }
+   },
+   "chewing_difficulty": {
+    "yes": {
+     "n": 136,
+     "pct": 7.526
+    }
+   },
+   "p": 0.12473604328464807,
+   "smd": 0.0408
+  },
+  "lost_to_follow_up": {
+   "good_to_fair": {
+    "yes": {
+     "n": 864,
+     "pct": 11.669
+    }
+   },
+   "chewing_difficulty": {
+    "yes": {
+     "n": 124,
+     "pct": 6.862
+    }
+   },
+   "p": 4.148987108646404e-09,
+   "smd": 0.1664
+  }
+ },
+ "missing": {
+  "income": {
+   "good_to_fair": 526,
+   "chewing_difficulty": 168
+  },
+  "smoking": {
+   "good_to_fair": 0,
+   "chewing_difficulty": 1
+  },
+  "alcohol_use": {
+   "good_to_fair": 0,
+   "chewing_difficulty": 0
+  },
+  "married": {
+   "good_to_fair": 0,
+   "chewing_difficulty": 0
+  },
+  "body_mass_index": {
+   "good_to_fair": 108,
+   "chewing_difficulty": 99
+  },
+  "regular_exercise": {
+   "good_to_fair": 0,
+   "chewing_difficulty": 0
+  },
+  "dental_visit": {
+   "good_to_fair": 4,
+   "chewing_difficulty": 1
+  },
+  "weight_loss": {
+   "good_to_fair": 0,
+   "chewing_difficulty": 3
+  }
+ },
+ "table_s2_missing_pct": {
+  "C015": 88.08,
+  "C022": 97.61,
+  "C027": 97.8,
+  "C037": 95.12,
+  "C042": 96.44,
+  "C052": 83.47,
+  "C063": 56.55
+ },
+ "n_original_panel": 10254
+}

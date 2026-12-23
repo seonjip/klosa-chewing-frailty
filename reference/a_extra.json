@@ -1,0 +1,49 @@
+{
+ "missing": {
+  "dental_visit": 5,
+  "wtchg": 3
+ },
+ "pct_dental_visit": {
+  "0": 26.8,
+  "1": 39.9
+ },
+ "pct_wtchg": {
+  "0": 6.5,
+  "1": 7.5
+ },
+ "raw_C106_values": {
+  "5.0": 7858,
+  "2.0": 617,
+  "1.0": 346,
+  "3.0": 275,
+  "4.0": 112,
+  "-9.0": 3
+ },
+ "M3_plus_dental_visit": {
+  "n": 9206,
+  "events": 1753,
+  "hr": "1.18 (1.06-1.31)",
+  "hr_M3_same_sample": "1.18 (1.07-1.31)"
+ },
+ "M3_plus_weight_change": {
+  "n": 9208,
+  "events": 1753,
+  "hr": "1.19 (1.07-1.32)",
+  "hr_M3_same_sample": "1.19 (1.07-1.32)"
+ },
+ "M3_plus_both": {
+  "n": 9203,
+  "events": 1753,
+  "hr": "1.19 (1.07-1.32)",
+  "hr_M3_same_sample": "1.19 (1.07-1.32)"
+ },
+ "fi_trajectory_lmm": {
+  "observations": 67290,
+  "persons": 9211,
+  "chew_baseline_diff": "2.60 (2.32 to 2.89)",
+  "chew_x_time_per_year": "0.047 (0.002 to 0.093)",
+  "p_chew_x_time": 0.042290627458373926,
+  "slope_ref_per_year": -1.573,
+  "note": "FI x100; random intercept and slope; adjusted for age (with age x time), sex, education; all interviews incl. after frailty onset; MAR under the mixed model"
+ }
+}

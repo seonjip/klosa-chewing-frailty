@@ -1,0 +1,28 @@
+{
+ "death_dates_corrected": {
+  "imputed_component": 320,
+  "impossible_day_recorded": 2,
+  "moved": 31,
+  "moved_recorded": 23,
+  "moved_imputed": 8,
+  "any_imputed_or_corrected": 343,
+  "excluded": {
+   "n": 8868,
+   "frailty": 1684,
+   "hr": "1.19 (1.07-1.32)"
+  }
+ },
+ "proxy_health_section": {
+  "original_panel": 167,
+  "cohort": 53,
+  "by_group": {
+   "good_to_fair": 37,
+   "chewing_difficulty": 16
+  },
+  "excluded": {
+   "n": 9158,
+   "frailty": 1739,
+   "hr": "1.18 (1.06-1.31)"
+  }
+ }
+}

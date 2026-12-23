@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software."
+type: software
+title: "Analysis code: chewing difficulty and incident frailty in the Korean Longitudinal Study of Aging"
+version: 1.0.0
+authors:
+  - family-names: Kim
+    given-names: Seon-Jip
+    orcid: "https://orcid.org/0000-0001-5909-5743"
+  - family-names: Lee
+    given-names: Jung-Ah
+    orcid: "https://orcid.org/0000-0003-0678-5956"
+  - family-names: Cho
+    given-names: Hyun-Jae
+    orcid: "https://orcid.org/0000-0002-3079-8629"

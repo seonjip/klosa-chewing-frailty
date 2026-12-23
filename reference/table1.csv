@@ -1,0 +1,18 @@
+Characteristic,Good-to-fair,Chewing difficulty,P,SMD
+N,7404,1807,,
+"Age, mean (SD), y",59.8 (10.3),67.4 (10.4),1.12e-166,0.73
+"Aged 45-64 y, No. (%)",4935 (66.7),664 (36.7),2.84e-120,0.63
+"Female, No. (%)",4091 (55.3),1079 (59.7),0.00068,0.09
+"Denture wearer, No. (%)",1446 (19.5),719 (39.8),7.63e-74,0.45
+Education,,,2.59e-110,0.63
+  Elementary or less,3006 (40.6),1253 (69.3),,
+  Middle school,1293 (17.5),239 (13.2),,
+  High school,2259 (30.5),236 (13.1),,
+  College or higher,846 (11.4),79 (4.4),,
+"Baseline FI, mean (SD)",0.064 (0.053),0.113 (0.061),3.39e-246,0.87
+"Baseline FI, median (IQR)",0.048 (0.016-0.097),0.110 (0.065-0.156),,
+"Prefrail (FI >0.10 to <0.25), No. (%)",1638 (22.1),983 (54.4),,0.70
+"Follow-up, median (IQR), y",17.8 (10.1-18.0),12.0 (6.0-17.9),,
+"Incident frailty, No. (%)",1151 (15.5),602 (33.3),,
+"Death before frailty, No. (%)",1760 (23.8),574 (31.8),,
+Frailty incidence per 1000 PY,11.2,29.2,,

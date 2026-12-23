@@ -1,0 +1,29 @@
+{
+ "C": {
+  "without_chewing": 0.8374,
+  "with_chewing": 0.8376,
+  "difference": "0.0002 (-0.0002 to 0.0008)"
+ },
+ "CR": {
+  "without_chewing": 0.7881,
+  "with_chewing": 0.7884,
+  "difference": "0.0003 (-0.0002 to 0.0009)"
+ },
+ "AUC5": {
+  "without_chewing": 0.8758,
+  "with_chewing": 0.8761,
+  "difference": "0.0004 (-0.0004 to 0.0017)"
+ },
+ "AUC10": {
+  "without_chewing": 0.8756,
+  "with_chewing": 0.8758,
+  "difference": "0.0002 (-0.0003 to 0.0012)"
+ },
+ "AUC15": {
+  "without_chewing": 0.8828,
+  "with_chewing": 0.8829,
+  "difference": "0.0001 (-0.0004 to 0.0008)"
+ },
+ "C_difference_optimism_corrected": 0.0001,
+ "notes": "C and AUC are cause-specific (deaths censored); CR is the competing-risk C-index (Wolbers 2009). Model A = age, sex, education, baseline FI; Model B = A + chewing difficulty."
+}

@@ -1,0 +1,11 @@
+"model","covariates","group","deaths","percent"
+"MA","observed","all",2334,40.3938811344019
+"MA","observed","good-to-fair",1760,37.3137046789626
+"MA","observed","chewing difficulty",574,49.8383246214634
+"MA","chewing set to good-to-fair","chewing difficulty",574,45.6074262648077
+"MA","chewing set to difficulty","good-to-fair",1760,41.3849796748979
+"MB","observed","all",2334,39.2334366963582
+"MB","observed","good-to-fair",1760,35.4547242015601
+"MB","observed","chewing difficulty",574,50.8197328476555
+"MB","chewing set to good-to-fair","chewing difficulty",574,47.692574420638
+"MB","chewing set to difficulty","good-to-fair",1760,38.2109788251544

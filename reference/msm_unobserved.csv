@@ -1,0 +1,9 @@
+"model","group","deaths","expected_frail_before_death","percent"
+"MA","death before observed frailty: all",2334,942.793185676941,40.3938811344019
+"MA","death before observed frailty: good-to-fair",1760,656.721202349741,37.3137046789626
+"MA","death before observed frailty: chewing difficulty",574,286.0719833272,49.8383246214634
+"MA","death after frailty had been observed and the last interview showed no frailty",169,64.348224644221,38.075872570545
+"MB","death before observed frailty: all",2334,915.708412493,39.2334366963582
+"MB","death before observed frailty: good-to-fair",1760,624.003145947457,35.4547242015601
+"MB","death before observed frailty: chewing difficulty",574,291.705266545542,50.8197328476555
+"MB","death after frailty had been observed and the last interview showed no frailty",169,92.1260462278854,54.5124533892813

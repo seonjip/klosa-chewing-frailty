@@ -1,0 +1,463 @@
+{
+ "participation": [
+  {
+   "wave": 2,
+   "year": 2008,
+   "group": 0,
+   "interviewed": 6679,
+   "lost": 345,
+   "intermittent": 290.0,
+   "deceased": 90,
+   "frail_before": 68,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 2,
+   "year": 2008,
+   "group": 1,
+   "interviewed": 1605,
+   "lost": 97,
+   "intermittent": 58.0,
+   "deceased": 47,
+   "frail_before": 67,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 2,
+   "year": 2008,
+   "group": "all",
+   "interviewed": 8284,
+   "lost": 442,
+   "intermittent": 348.0,
+   "deceased": 137,
+   "frail_before": 135,
+   "at_risk_interviewed": 8149.0
+  },
+  {
+   "wave": 3,
+   "year": 2010,
+   "group": 0,
+   "interviewed": 6168,
+   "lost": 603,
+   "intermittent": 372.0,
+   "deceased": 261,
+   "frail_before": 195,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 3,
+   "year": 2010,
+   "group": 1,
+   "interviewed": 1450,
+   "lost": 151,
+   "intermittent": 60.0,
+   "deceased": 146,
+   "frail_before": 177,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 3,
+   "year": 2010,
+   "group": "all",
+   "interviewed": 7618,
+   "lost": 754,
+   "intermittent": 432.0,
+   "deceased": 407,
+   "frail_before": 372,
+   "at_risk_interviewed": 7326.0
+  },
+  {
+   "wave": 4,
+   "year": 2012,
+   "group": 0,
+   "interviewed": 5888,
+   "lost": 767,
+   "intermittent": 302.0,
+   "deceased": 447,
+   "frail_before": 306,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 4,
+   "year": 2012,
+   "group": 1,
+   "interviewed": 1354,
+   "lost": 170,
+   "intermittent": 37.0,
+   "deceased": 246,
+   "frail_before": 256,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 4,
+   "year": 2012,
+   "group": "all",
+   "interviewed": 7242,
+   "lost": 937,
+   "intermittent": 339.0,
+   "deceased": 693,
+   "frail_before": 562,
+   "at_risk_interviewed": 6873.0
+  },
+  {
+   "wave": 5,
+   "year": 2014,
+   "group": 0,
+   "interviewed": 5615,
+   "lost": 820,
+   "intermittent": 266.0,
+   "deceased": 703,
+   "frail_before": 440,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 5,
+   "year": 2014,
+   "group": 1,
+   "interviewed": 1212,
+   "lost": 195,
+   "intermittent": 45.0,
+   "deceased": 355,
+   "frail_before": 325,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 5,
+   "year": 2014,
+   "group": "all",
+   "interviewed": 6827,
+   "lost": 1015,
+   "intermittent": 311.0,
+   "deceased": 1058,
+   "frail_before": 765,
+   "at_risk_interviewed": 6373.0
+  },
+  {
+   "wave": 6,
+   "year": 2016,
+   "group": 0,
+   "interviewed": 5366,
+   "lost": 830,
+   "intermittent": 240.0,
+   "deceased": 968,
+   "frail_before": 564,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 6,
+   "year": 2016,
+   "group": 1,
+   "interviewed": 1097,
+   "lost": 184,
+   "intermittent": 37.0,
+   "deceased": 489,
+   "frail_before": 381,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 6,
+   "year": 2016,
+   "group": "all",
+   "interviewed": 6463,
+   "lost": 1014,
+   "intermittent": 277.0,
+   "deceased": 1457,
+   "frail_before": 945,
+   "at_risk_interviewed": 5949.0
+  },
+  {
+   "wave": 7,
+   "year": 2018,
+   "group": 0,
+   "interviewed": 5022,
+   "lost": 822,
+   "intermittent": 227.0,
+   "deceased": 1333,
+   "frail_before": 705,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 7,
+   "year": 2018,
+   "group": 1,
+   "interviewed": 990,
+   "lost": 178,
+   "intermittent": 41.0,
+   "deceased": 598,
+   "frail_before": 446,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 7,
+   "year": 2018,
+   "group": "all",
+   "interviewed": 6012,
+   "lost": 1000,
+   "intermittent": 268.0,
+   "deceased": 1931,
+   "frail_before": 1151,
+   "at_risk_interviewed": 5462.0
+  },
+  {
+   "wave": 8,
+   "year": 2020,
+   "group": 0,
+   "interviewed": 4723,
+   "lost": 815,
+   "intermittent": 183.0,
+   "deceased": 1683,
+   "frail_before": 827,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 8,
+   "year": 2020,
+   "group": 1,
+   "interviewed": 897,
+   "lost": 169,
+   "intermittent": 31.0,
+   "deceased": 710,
+   "frail_before": 492,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 8,
+   "year": 2020,
+   "group": "all",
+   "interviewed": 5620,
+   "lost": 984,
+   "intermittent": 214.0,
+   "deceased": 2393,
+   "frail_before": 1319,
+   "at_risk_interviewed": 5052.0
+  },
+  {
+   "wave": 9,
+   "year": 2022,
+   "group": 0,
+   "interviewed": 4450,
+   "lost": 798,
+   "intermittent": 126.0,
+   "deceased": 2030,
+   "frail_before": 943,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 9,
+   "year": 2022,
+   "group": 1,
+   "interviewed": 790,
+   "lost": 153,
+   "intermittent": 27.0,
+   "deceased": 837,
+   "frail_before": 532,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 9,
+   "year": 2022,
+   "group": "all",
+   "interviewed": 5240,
+   "lost": 951,
+   "intermittent": 153.0,
+   "deceased": 2867,
+   "frail_before": 1475,
+   "at_risk_interviewed": 4669.0
+  },
+  {
+   "wave": 10,
+   "year": 2024,
+   "group": 0,
+   "interviewed": 4089,
+   "lost": 943,
+   "intermittent": 0.0,
+   "deceased": 2372,
+   "frail_before": 1083,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 10,
+   "year": 2024,
+   "group": 1,
+   "interviewed": 684,
+   "lost": 173,
+   "intermittent": 0.0,
+   "deceased": 950,
+   "frail_before": 585,
+   "at_risk_interviewed": 0.0
+  },
+  {
+   "wave": 10,
+   "year": 2024,
+   "group": "all",
+   "interviewed": 4773,
+   "lost": 1116,
+   "intermittent": 0.0,
+   "deceased": 3322,
+   "frail_before": 1668,
+   "at_risk_interviewed": 4221.0
+  }
+ ],
+ "final_status": {
+  "0": {
+   "complete": 3629,
+   "death": 1760,
+   "frailty": 1151,
+   "lost": 864
+  },
+  "1": {
+   "frailty": 602,
+   "death": 574,
+   "complete": 507,
+   "lost": 124
+  }
+ },
+ "final_status_all": {
+  "complete": 4136,
+  "death": 2334,
+  "frailty": 1753,
+  "lost": 988
+ },
+ "baseline_by_status": {
+  "complete": {
+   "n": 4136,
+   "age": "55.7 (7.4)",
+   "female": "58.8",
+   "edu_elem": "33.7",
+   "chew": "12.3",
+   "fi0": "0.051 (0.045)",
+   "urban": "77.5"
+  },
+  "frailty": {
+   "n": 1753,
+   "age": "69.8 (8.8)",
+   "female": "59.2",
+   "edu_elem": "70.1",
+   "chew": "34.3",
+   "fi0": "0.117 (0.060)",
+   "urban": "71.5"
+  },
+  "death": {
+   "n": 2334,
+   "age": "66.8 (10.5)",
+   "female": "48.9",
+   "edu_elem": "57.5",
+   "chew": "24.6",
+   "fi0": "0.088 (0.058)",
+   "urban": "74.1"
+  },
+  "lost": {
+   "n": 988,
+   "age": "56.5 (9.6)",
+   "female": "56.9",
+   "edu_elem": "29.7",
+   "chew": "12.6",
+   "fi0": "0.053 (0.049)",
+   "urban": "86.8"
+  }
+ },
+ "loss_hr_crude": "0.74 (0.62-0.90)",
+ "loss_hr_adj": "0.97 (0.79-1.18)",
+ "loss_hr_terms": {
+  "poor_chew": "0.97 (0.79-1.18)",
+  "age10": "0.84 (0.77-0.91)",
+  "female": "1.13 (0.99-1.29)",
+  "edu2": "1.10 (0.89-1.34)",
+  "edu3": "1.48 (1.24-1.77)",
+  "edu4": "1.64 (1.31-2.05)",
+  "fi01": "0.88 (0.75-1.03)"
+ },
+ "lost_pct": {
+  "0": 11.7,
+  "1": 6.9
+ },
+ "cif_three_events_18y": {
+  "1_0": 15.0,
+  "2_0": 23.7,
+  "3_0": 11.7,
+  "1_1": 33.0,
+  "2_1": 31.8,
+  "3_1": 6.9
+ },
+ "ipcw_censoring_model": {
+  "const": "OR 24.43 (p=3.306e-27)",
+  "poor_chew": "OR 1.03 (p=0.7756)",
+  "lastfi": "OR 0.97 (p=0.7232)",
+  "age10": "OR 1.14 (p=0.003675)",
+  "female": "OR 0.90 (p=0.1449)",
+  "edu2": "OR 0.92 (p=0.3936)",
+  "edu3": "OR 0.67 (p=1.479e-05)",
+  "edu4": "OR 0.60 (p=1.513e-05)",
+  "fi01": "OR 1.12 (p=0.2098)"
+ },
+ "ipcw_loss_model": {
+  "poor_chew": {
+   "or_loss": "0.97 (0.80-1.19)",
+   "p": 0.77562
+  },
+  "lastfi": {
+   "or_loss": "1.03 (0.88-1.20)",
+   "p": 0.72323
+  },
+  "age10": {
+   "or_loss": "0.88 (0.80-0.96)",
+   "p": 0.00367
+  },
+  "female": {
+   "or_loss": "1.11 (0.97-1.27)",
+   "p": 0.14487
+  },
+  "edu2": {
+   "or_loss": "1.09 (0.89-1.34)",
+   "p": 0.39362
+  },
+  "edu3": {
+   "or_loss": "1.49 (1.24-1.78)",
+   "p": 1e-05
+  },
+  "edu4": {
+   "or_loss": "1.65 (1.32-2.08)",
+   "p": 2e-05
+  },
+  "fi01": {
+   "or_loss": "0.89 (0.74-1.07)",
+   "p": 0.20978
+  }
+ },
+ "ipcw_records": {
+  "person_waves": 62937,
+  "censoring_events": 988,
+  "lost": 988,
+  "records_in_censoring_model": 51623
+ },
+ "ipcw_weights": {
+  "mean": 1.0,
+  "min": 0.995,
+  "max": 1.007,
+  "p1": 0.998,
+  "p99": 1.002
+ },
+ "hr_counting_unweighted": "1.18 (1.05-1.33)",
+ "hr_ipcw": "1.18 (1.05-1.33)",
+ "hr_ipcw_untrunc": "1.18 (1.05-1.33)",
+ "ipcw_wave_only_numerator": {
+  "min": 0.925,
+  "max": 1.125,
+  "p1": 0.956,
+  "p99": 1.07,
+  "hr": "1.18 (1.05-1.33)",
+  "hr_untrunc": "1.18 (1.05-1.33)"
+ },
+ "cp_records": {
+  "records": 61949,
+  "person_years": 123534.9
+ },
+ "events_in_cp": 1753,
+ "deaths_reclassified_gap": 844,
+ "hr_death_gap_censored": "1.21 (1.09-1.34)",
+ "death_gap_model": {
+  "n": 8788,
+  "events": 1753,
+  "dropped_no_followup_interview": 423
+ }
+}

@@ -1,0 +1,10 @@
+# Python 3.13.18; versions as reported in the manuscript (Methods, Software)
+numpy==2.5.3
+pandas==2.3.3
+scipy==1.18.1
+lifelines==0.30.3
+statsmodels==0.15.0
+pyreadstat==1.3.7
+matplotlib==3.11.2
+# Pillow is installed with matplotlib and is used only to write the TIFF files.
+# R 4.5.3 with cmprsk 2.2-12 (check of the Fine-Gray model) and msm 1.8.2 (three-state model): see README.md.

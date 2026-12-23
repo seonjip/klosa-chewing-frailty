@@ -1,0 +1,98 @@
+{
+ "5y": {
+  "observed_cif_pct": 5.35,
+  "mean_predicted_pct": {
+   "without_chewing": 5.3,
+   "with_chewing": 5.3
+  },
+  "observed_to_expected": {
+   "without_chewing": 1.01,
+   "with_chewing": 1.01
+  },
+  "max_abs_difference_across_tenths_pp": {
+   "without_chewing": 2.47,
+   "with_chewing": 1.91
+  },
+  "brier_null": 0.05064,
+  "brier": {
+   "without_chewing": 0.04414,
+   "with_chewing": 0.04399
+  },
+  "scaled_brier": {
+   "without_chewing": 0.1284,
+   "with_chewing": 0.1312
+  },
+  "brier_difference": "-0.00014 (-0.00034 to -0.00002)",
+  "brier_difference_values": [
+   -0.0001423,
+   -0.0003395,
+   -2.44e-05
+  ],
+  "brier_difference_optimism_corrected": -0.00014
+ },
+ "10y": {
+  "observed_cif_pct": 10.61,
+  "mean_predicted_pct": {
+   "without_chewing": 10.49,
+   "with_chewing": 10.49
+  },
+  "observed_to_expected": {
+   "without_chewing": 1.012,
+   "with_chewing": 1.012
+  },
+  "max_abs_difference_across_tenths_pp": {
+   "without_chewing": 2.82,
+   "with_chewing": 2.79
+  },
+  "brier_null": 0.09486,
+  "brier": {
+   "without_chewing": 0.07801,
+   "with_chewing": 0.07784
+  },
+  "scaled_brier": {
+   "without_chewing": 0.1776,
+   "with_chewing": 0.1793
+  },
+  "brier_difference": "-0.00017 (-0.00046 to 0.00000)",
+  "brier_difference_values": [
+   -0.0001688,
+   -0.0004567,
+   5e-07
+  ],
+  "brier_difference_optimism_corrected": -0.00015
+ },
+ "15y": {
+  "observed_cif_pct": 15.94,
+  "mean_predicted_pct": {
+   "without_chewing": 15.61,
+   "with_chewing": 15.61
+  },
+  "observed_to_expected": {
+   "without_chewing": 1.021,
+   "with_chewing": 1.021
+  },
+  "max_abs_difference_across_tenths_pp": {
+   "without_chewing": 3.63,
+   "with_chewing": 3.54
+  },
+  "brier_null": 0.13399,
+  "brier": {
+   "without_chewing": 0.10855,
+   "with_chewing": 0.10837
+  },
+  "scaled_brier": {
+   "without_chewing": 0.1898,
+   "with_chewing": 0.1912
+  },
+  "brier_difference": "-0.00018 (-0.00052 to 0.00001)",
+  "brier_difference_values": [
+   -0.0001816,
+   -0.000521,
+   9.9e-06
+  ],
+  "brier_difference_optimism_corrected": -0.00015
+ },
+ "notes": "Predicted cumulative incidence of frailty from cause-specific Cox models for frailty and for death before frailty. Base model: age, sex, education and baseline frailty index; second model adds chewing difficulty. Observed cumulative incidence: Aalen-Johansen. Brier score: inverse-probability-of-censoring weights from the Kaplan-Meier estimate of the censoring distribution; difference = with chewing minus without (negative values favor the model with chewing); 95% percentile intervals from 200 bootstrap replicates. Apparent performance in the development cohort.",
+ "reps": 200,
+ "seconds": 218
+}

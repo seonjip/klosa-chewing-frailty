@@ -1,0 +1,19 @@
+{
+ "eds": 993,
+ "strata": 52,
+ "eds_spanning_>1_stratum": 0,
+ "M1_weighted_clusterrobust": "3.00 (2.63-3.41)",
+ "M2_weighted_clusterrobust": "1.53 (1.35-1.74)",
+ "M3_weighted_clusterrobust": "1.16 (1.02-1.33)",
+ "death_M3_weighted_clusterrobust": "1.06 (0.95-1.19)",
+ "M1_weighted_raowu": "3.00 (2.65-3.39)",
+ "M2_weighted_raowu": "1.53 (1.36-1.73)",
+ "M3_weighted_raowu": "1.16 (1.02-1.33)",
+ "death_M3_weighted_raowu": "1.06 (0.96-1.18)",
+ "weight_summary": {
+  "wt0_min": 277.7,
+  "wt0_max": 6546.8,
+  "combined_min": 277.6,
+  "combined_max": 6560.8
+ }
+}

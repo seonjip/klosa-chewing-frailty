@@ -1,0 +1,44 @@
+{
+ "engine_check": {
+  "M1": {
+   "lifelines": "2.74 (2.48-3.03)",
+   "statsmodels": "2.74 (2.48-3.03)"
+  },
+  "M2": {
+   "lifelines": "1.51 (1.37-1.67)",
+   "statsmodels": "1.51 (1.37-1.67)"
+  },
+  "M3": {
+   "lifelines": "1.18 (1.07-1.31)",
+   "statsmodels": "1.18 (1.07-1.31)"
+  }
+ },
+ "fi_knots_10_50_90": [
+  0.0,
+  0.0645,
+  0.1586
+ ],
+ "spline_models": {
+  "rcs_age": {
+   "lifelines": "1.19 (1.08-1.32)",
+   "statsmodels": "1.19 (1.08-1.32)"
+  },
+  "rcs_FI": {
+   "lifelines": "1.18 (1.07-1.31)",
+   "statsmodels": "1.18 (1.07-1.31)"
+  },
+  "rcs_age_and_FI": {
+   "lifelines": "1.19 (1.07-1.32)",
+   "statsmodels": "1.19 (1.07-1.32)"
+  }
+ },
+ "chewing_x_logtime": {
+  "coef": -0.163,
+  "se": 0.058,
+  "p": 0.00513,
+  "hr_at_2y": 1.45,
+  "hr_at_10y": 1.11,
+  "hr_at_16y": 1.03
+ },
+ "stratified_age_band_FI_quartile": "1.18 (1.06-1.31)"
+}

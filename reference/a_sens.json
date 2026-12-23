@@ -1,0 +1,317 @@
+{
+ "missing_in_analytic": {
+  "age": 0,
+  "female": 0,
+  "edu": 0,
+  "FI0": 0,
+  "chew0": 0,
+  "married": 0,
+  "hhinc": 694,
+  "smoke": 1,
+  "alc": 0,
+  "bmi": 207,
+  "exercise": 0
+ },
+ "excluded_missing_core": "see flow (edu missing excluded before analytic cohort)",
+ "model4_complete_case": {
+  "n": 8345,
+  "events": 1521,
+  "hr": "1.17 (1.04-1.31)"
+ },
+ "models_on_M4_cc_subset": {
+  "M1": "2.68 (2.41-2.98)",
+  "M2": "1.51 (1.36-1.69)",
+  "M3": "1.16 (1.04-1.30)",
+  "M4": "1.17 (1.04-1.31)"
+ },
+ "model4_MI": {
+  "n": 9211,
+  "m": 20,
+  "hr": "1.19 (1.07-1.32)",
+  "p": 0.001192062215194865
+ },
+ "outcome_sensitivity": {
+  "onset_midpoint": {
+   "n": 9211,
+   "events": 1753,
+   "hr": "1.19 (1.07-1.31)"
+  },
+  "onset_start": {
+   "n": 9211,
+   "events": 1753,
+   "hr": "1.18 (1.06-1.31)"
+  },
+  "confirmed_two_waves": {
+   "n": 9207,
+   "events": 1141,
+   "hr": "1.18 (1.04-1.34)"
+  },
+  "threshold_0.20": {
+   "n": 8889,
+   "events": 2356,
+   "hr": "1.21 (1.10-1.32)"
+  },
+  "threshold_0.30": {
+   "n": 9370,
+   "events": 1397,
+   "hr": "1.16 (1.03-1.30)"
+  },
+  "backbone_25item": {
+   "n": 9339,
+   "events": 1535,
+   "hr": "1.27 (1.14-1.42)"
+  },
+  "dichotomous_coding": {
+   "n": 9212,
+   "events": 1740,
+   "hr": "1.15 (1.04-1.28)"
+  },
+  "landmark_2.5y": {
+   "n": 8579,
+   "events": 1502,
+   "hr": "1.15 (1.02-1.29)"
+  },
+  "landmark_4.5y": {
+   "n": 8039,
+   "events": 1269,
+   "hr": "1.12 (0.99-1.27)"
+  },
+  "truncate_10y": {
+   "n": 9211,
+   "events": 944,
+   "hr": "1.24 (1.08-1.42)"
+  },
+  "truncate_15y": {
+   "n": 9211,
+   "events": 1396,
+   "hr": "1.22 (1.09-1.37)"
+  },
+  "exclude_baseline_FI_0.20_0.25": {
+   "n": 8889,
+   "events": 1578,
+   "hr": "1.17 (1.04-1.30)"
+  }
+ },
+ "discrete_time_cloglog": {
+  "person_waves": 55004,
+  "events": 1753,
+  "hr": "1.22 (1.10-1.36)"
+ },
+ "age_modelling": {
+  "rcs_age_4knots": "1.19 (1.08-1.32)",
+  "age_5y_categories": "1.20 (1.08-1.33)",
+  "attained_age_timescale": "1.16 (1.04-1.28)",
+  "attained_age_plus_rcs_baseline_age": "1.20 (1.08-1.33)"
+ },
+ "rcs_baseline_FI": "1.18 (1.07-1.31)",
+ "rcs_age_and_FI": "1.19 (1.07-1.32)",
+ "interaction": {
+  "chewing x baseline FI (per 0.1, continuous)": {
+   "ratio_of_HR": "1.02 (0.86-1.22)",
+   "p": 0.78719
+  },
+  "chewing x robust (FI<=0.10)": {
+   "ratio_of_HR": "1.10 (0.89-1.37)",
+   "p": 0.36133
+  },
+  "chewing x age (per 10 y)": {
+   "ratio_of_HR": "0.94 (0.84-1.05)",
+   "p": 0.25212
+  },
+  "chewing x age>=65": {
+   "ratio_of_HR": "0.99 (0.77-1.28)",
+   "p": 0.96055
+  },
+  "chewing x female": {
+   "ratio_of_HR": "0.90 (0.74-1.10)",
+   "p": 0.32088
+  }
+ },
+ "subgroups": {
+  "age 45-64": {
+   "n": 5599,
+   "events": 443,
+   "hr": "0.96 (0.75-1.22)"
+  },
+  "age >=65": {
+   "n": 3612,
+   "events": 1310,
+   "hr": "1.25 (1.12-1.41)"
+  },
+  "men": {
+   "n": 4041,
+   "events": 716,
+   "hr": "1.27 (1.08-1.50)"
+  },
+  "women": {
+   "n": 5170,
+   "events": 1037,
+   "hr": "1.13 (0.99-1.29)"
+  },
+  "robust FI<=0.10": {
+   "n": 6590,
+   "events": 740,
+   "hr": "1.18 (0.99-1.42)"
+  },
+  "prefrail FI 0.10-0.25": {
+   "n": 2621,
+   "events": 1013,
+   "hr": "1.18 (1.04-1.34)"
+  }
+ },
+ "ph_schoenfeld_rank": {
+  "age10": {
+   "chi2": 27.43,
+   "p": 0.0
+  },
+  "edu2": {
+   "chi2": 1.16,
+   "p": 0.28177
+  },
+  "edu3": {
+   "chi2": 0.43,
+   "p": 0.51378
+  },
+  "edu4": {
+   "chi2": 0.58,
+   "p": 0.44673
+  },
+  "female": {
+   "chi2": 0.05,
+   "p": 0.82181
+  },
+  "fi01": {
+   "chi2": 41.52,
+   "p": 0.0
+  },
+  "poor_chew": {
+   "chi2": 2.13,
+   "p": 0.1441
+  }
+ },
+ "ph_schoenfeld_km": {
+  "age10": {
+   "chi2": 25.12,
+   "p": 0.0
+  },
+  "edu2": {
+   "chi2": 1.46,
+   "p": 0.22721
+  },
+  "edu3": {
+   "chi2": 0.38,
+   "p": 0.53783
+  },
+  "edu4": {
+   "chi2": 0.31,
+   "p": 0.57531
+  },
+  "female": {
+   "chi2": 0.11,
+   "p": 0.74454
+  },
+  "fi01": {
+   "chi2": 34.16,
+   "p": 0.0
+  },
+  "poor_chew": {
+   "chi2": 2.24,
+   "p": 0.13456
+  }
+ },
+ "ph_global_piecewise_LR": {
+  "chi2": 68.54,
+  "df": 14,
+  "p": 3.5458001276960628e-09
+ },
+ "ph_chewing_piecewise_LR": {
+  "chi2": 4.61,
+  "df": 2,
+  "p": 0.09966536180678393
+ },
+ "hr_by_period": {
+  "0-6 y": {
+   "events": 571,
+   "hr": "1.26 (1.06-1.50)"
+  },
+  "6-12 y": {
+   "events": 579,
+   "hr": "1.22 (1.02-1.46)"
+  },
+  ">12 y": {
+   "events": 603,
+   "hr": "1.05 (0.87-1.27)"
+  }
+ },
+ "chewing_x_logtime": {
+  "coef": -0.371,
+  "p": 0.0
+ },
+ "denture": {
+  "n_wearers_denture_item": 2165,
+  "n_nonwearers_standard_item": 7046,
+  "pct_difficulty_wearers": 33.2,
+  "pct_difficulty_nonwearers": 15.4,
+  "wearers_both_items": 2165,
+  "spearman_c086_c087_wearers": 0.176,
+  "kappa_dichotomous_wearers": 0.233,
+  "pct_difficulty_wearers_c086_vs_c087": "33.2 vs 73.4",
+  "crosstab_wearers_c086_rows_c087_cols": {
+   "1.0": {
+    "1.0": 2,
+    "2.0": 2,
+    "3.0": 0,
+    "4.0": 0,
+    "5.0": 0
+   },
+   "2.0": {
+    "1.0": 2,
+    "2.0": 130,
+    "3.0": 23,
+    "4.0": 6,
+    "5.0": 1
+   },
+   "3.0": {
+    "1.0": 0,
+    "2.0": 52,
+    "3.0": 319,
+    "4.0": 37,
+    "5.0": 1
+   },
+   "4.0": {
+    "1.0": 11,
+    "2.0": 272,
+    "3.0": 324,
+    "4.0": 483,
+    "5.0": 8
+   },
+   "5.0": {
+    "1.0": 15,
+    "2.0": 145,
+    "3.0": 149,
+    "4.0": 152,
+    "5.0": 31
+   }
+  },
+  "uniform_item_C087_all": {
+   "n": 9211,
+   "pct": 29.1,
+   "hr": "1.12 (1.02-1.24)"
+  },
+  "excluding_denture_wearers": {
+   "n": 7046,
+   "events": 1038,
+   "hr": "1.07 (0.92-1.23)"
+  },
+  "adjusted_for_denture_use": "1.18 (1.06-1.31)",
+  "chewing_x_denture_interaction": {
+   "ratio": "1.04 (0.85-1.27)",
+   "p": 0.72336
+  },
+  "denture_wearers_only": {
+   "n": 2165,
+   "events": 715,
+   "hr": "1.29 (1.11-1.50)"
+  }
+ }
+}
